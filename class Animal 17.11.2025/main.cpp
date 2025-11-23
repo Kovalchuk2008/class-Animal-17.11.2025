@@ -125,6 +125,42 @@ public:
 
 int main()
 {
+
+	Animal* animal = nullptr;
+
+	int choice = 0;
+
+	cout << "1. Elephant" << endl;
+	cout << "2. Penguin" << endl;
+	cout << "3.Shark" << endl;
+	cout << "4.Parrot" << endl;
+	cout << "Make your choice";
+
+	cin >> choice;
+
+	switch (choice)
+	{
+	case 1:
+		animal = new Elephant;
+		break;
+	case 2:
+		animal = new Penguin;
+		break;
+	case 3:
+		animal = new Shark;
+		break;
+	case 4:
+		animal = new Parrot;
+		break;
+	}
+
+	animal->Eat();
+	animal->Move();
+	animal->Print();
+
+	delete animal;
+
+
 	Elephant obj1("Chordates", 15, "Leaves", 1120.4, "Asia");
 	obj1.Eat();
 	obj1.Print();
